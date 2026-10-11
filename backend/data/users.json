@@ -1,0 +1,12 @@
+[
+  {
+    "id": "USR-4B0C0B68423A",
+    "name": "Dorn",
+    "email": "dornaldmmhlanga@gmail.com",
+    "role": "user",
+    "salt": "fcc447de29c6cf39362497042dda3535",
+    "password_hash": "81c7d3b8a963d012178422bf7fcb90aa47db730f34a88f0d5b7308e624b3a49b",
+    "active": true,
+    "created_at": "2026-10-11T14:23:03.422458+00:00"
+  }
+]

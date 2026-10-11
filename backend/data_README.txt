@@ -1,0 +1,1 @@
+The backend creates a data/ folder at runtime. workspace_state.json stores local test changes (observations, settings, alert acknowledgements, and audit entries). It is ignored by Git and should be backed up or replaced by a managed database before multi-user/production deployment.
